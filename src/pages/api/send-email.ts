@@ -28,9 +28,8 @@ export const POST: APIRoute = async ({ request }) => {
     // Initialize Resend
     const resend = new Resend(import.meta.env.RESEND_API_KEY);
 
-    // No need to send notification email - Slack webhook handles notifications
     // Contact form submissions will trigger contact.created webhook if user consents to marketing
-    console.log('Contact form processed - notifications handled via Slack webhook');
+    console.log('Contact form processed');
 
     // Create contact and send welcome email if user consented to marketing communications
     if (additionalConsent === 'Yes' && email) {

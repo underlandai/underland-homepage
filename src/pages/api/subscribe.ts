@@ -66,7 +66,6 @@ export const POST: APIRoute = async ({ request }) => {
       // Don't throw here - we still want to send the notification email
     }
 
-    // No need to send notification email - Slack webhook handles notifications via contact.created event
 
     // Send welcome email to the subscriber
     try {
